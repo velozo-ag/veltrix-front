@@ -242,7 +242,7 @@ const Combos = () => (
               "Rutina Personalizada",
               "Soporte Básico",
             ],
-            img: "https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&q=80&w=500",
+            img: "https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?auto=format&fit=crop&q=80&w=500",
           },
           {
             name: "Seguimiento Quincenal",
@@ -253,7 +253,7 @@ const Combos = () => (
               "Ajustes de Carga",
               "Corrección Técnica",
             ],
-            img: "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&q=80&w=500",
+            img: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=500",
           },
           {
             name: "Pack Trimestral",
@@ -264,7 +264,7 @@ const Combos = () => (
               "Seguimiento Continuo",
               "Objetivos a Largo Plazo",
             ],
-            img: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=500",
+            img: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=500",
           },
         ].map((combo, i) => (
           <div
