@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  /* CAMBIO: Usamos las nuevas variables de tu sistema de diseño */
+  @apply bg-dark-bg text-text-main overflow-x-hidden; 
+}
+
+/* Scrollbar personalizada para que combine con el tema Dark */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-dark-bg;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-metal/50 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-brand;
+}
