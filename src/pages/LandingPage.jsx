@@ -56,10 +56,10 @@ const Hero = () => (
         </p>
 
         <div className="flex flex-wrap gap-4 font-sans">
-          <button className="bg-brand text-white px-8 py-4 font-bold uppercase tracking-wider hover:bg-brand-light transition-colors rounded-sm shadow-lg shadow-brand/20 w-full sm:w-auto">
+          <Link to={"/planes"} className="bg-brand text-white px-8 py-4 font-bold uppercase tracking-wider hover:bg-brand-light transition-colors rounded-sm shadow-lg shadow-brand/20 w-full sm:w-auto">
             Ver Planes
-          </button>
-          <button className="px-8 py-4 font-bold uppercase tracking-wider text-white border border-dark-border hover:border-brand-light hover:text-brand-light transition-all rounded-sm flex items-center gap-2 bg-dark-bg/50 backdrop-blur-sm w-full sm:w-auto">
+          </Link>
+          <button className="px-8 py-4 font-bold uppercase tracking-wider text-white border border-dark-border hover:border-brand-light hover:text-brand-light transition-all rounded-sm flex items-center gap-2 bg-dark-bg/50 backdrop-blur-sm w-full sm:w-auto hidden">
             <FaPlay className="text-xs" /> Conoce Veltrix
           </button>
         </div>
